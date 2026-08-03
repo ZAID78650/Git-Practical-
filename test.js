@@ -1,1 +1,2 @@
-console.log("Test Passed");
+console.log("Test Failed");
+throw new Error("Test Failed");
